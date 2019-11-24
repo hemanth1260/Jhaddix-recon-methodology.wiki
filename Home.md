@@ -1,9 +1,12 @@
 Welcome to the Jhaddix-recon-methodology wiki!
 
-ASN->Aquisition->Shodan->linked Discovery->Rev Whois->Dorks->ScrapeJS
+ASN->Aquisition->Shodan->linked Discovery(Spider using burp)->Rev Whois(whoxy.com)->Dorks->ScrapeJS
 
 1. Look for ASN
 https://bgp.he.net/ (Copy paste the asn and create new file run bgp.sh to have only numbers in the new file (bash bgp.sh newfilename)
+or sslScrape
+Install sslScrape and provide the ip range and it will get all root domains for port 443.
+sudo python3 sslScrape.py iprange
 or
 Download asnlookup and install (python3 asnlookup.py -o aol)
 2. Find root domains for target using amass intel  (amass intel -asn 1234,5432,6778)
