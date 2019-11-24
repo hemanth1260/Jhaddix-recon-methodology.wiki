@@ -9,4 +9,6 @@ Download asnlookup and install (python3 asnlookup.py -o aol)
 https://www.crunchbase.com/
 4. Using amass enum get all http and https subdomains which are live using sslscrape
 5. Take screenshot ( Aqautone , Eyewitness, Gowitness)
+6. Check for interesting endpoints and bruteforce using ffuf tool with wordlist
+7. Add those to burpsuite and do spidering and check if any interesting endpoints are there.
 
